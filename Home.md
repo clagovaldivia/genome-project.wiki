@@ -1,7 +1,14 @@
+# Project Plan
+## Goals
+## Type of Sample
+## Type of Data
+
+### Schedule 
+
 **Week 1**
 
 * Trimming RNA - Trimmomatic (15')
-* Quality control of DNA and RNA - fasqc (20')
+* Quality control of DNA and RNA (before and after) - fasqc (20')
 * DNA Assembly
 
 **Week 2**
