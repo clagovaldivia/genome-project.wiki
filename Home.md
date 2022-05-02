@@ -41,10 +41,10 @@ Complete the report. Megahit
 |Day|Hours|Process                |Software               |Data type|Status     |Estimated time|
 |---|-----|-----------------------|-----------------------|---------|-----------|--------------|
 |1  |2    |Project Planning       |-                      |-        |Completed  |NS            |
-|2  |2    |DNA assembly           |FastQC                 |Illumina |Incompleted|NS            |
-|3  |2    |                       |Trimmomatic            |Illumina |Incompleted|NS            |
-|4  |2    |DNA assembly evaluation|Quast                  |Illumina |Incompleted|NS            |
-|5  |2    |Binning                |Metabat                |Illumina |Incompleted|NS            |
+|2  |2    |DNA assembly           |FastQC                 |Illumina |Completed|NS            |
+|3  |2    |                       |Trimmomatic            |Illumina |Completed|NS            |
+|4  |2    |DNA assembly evaluation|Quast                  |Illumina |Completed|NS            |
+|5  |2    |Binning                |Metabat                |Illumina |Completed|NS            |
 |6  |2    |Bin evaluation         |CheckM                 |Illumina |Incompleted|NS            |
 |7  |2    |Mapping RNA to bins    |BWA and Samtools       |Illumina |Incompleted|NS            |
 |8  |2    |Read coverage          |Samtools               |Illumina |Incompleted|NS            |
