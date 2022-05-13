@@ -1,6 +1,10 @@
 # Project Plan
 ## Goals
+This project is based on the paper "Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico 'Dead Zone'" by Thrash et al., 2017. The aim of this project is to identify differences between taxonomic and metabolic composition of prokaryotic communities from metagenomic and metatranscriptomic analysis of samples from oxic and hypoxic zones in the Northern Gulf of Mexico, due to annual algal blooms and water column stratification.
+
 ## Type of Sample
+
+
 ## Type of Data
 
 ### Schedule 
