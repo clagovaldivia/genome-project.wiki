@@ -7,15 +7,16 @@ This project is based on the paper "Metabolic Roles of Uncultivated Bacterioplan
 
 ## Type of Data
 
-Short-read Illumina reads in a total of six samples were used in the authors research. Four represented hypoxic profiles (D2, D3, E2, E4) and 2 represented oxic profiles (D1, E2A). For our study, a subsample was selected in order to perform the analyses:
+Short-read Illumina reads in a total of six samples were used in the authors research. 
+Four represented **hypoxic **profiles **(D2, D3, E2, E4)** and 2 represented **oxic **profiles **(D1, E2A)**. For our study, a subsample was selected in order to perform the analyses:
 
-DNA samples:
-SAMN05791315 / SRR4342129 (_1 forward / _2 reverse : paired, trimmed) --> D1 (oxic sample)
-SAMN05791317 --> SRR4342133 (_1 forward / _2 reverse : paired, trimmed) --> D3 (hypoxic sample)
+**DNA samples:**
+* SAMN05791315 / SRR4342129 (_1 forward / _2 reverse : paired, trimmed) --> D1 (oxic sample)
+* SAMN05791317 --> SRR4342133 (_1 forward / _2 reverse : paired, trimmed) --> D3 (hypoxic sample)
 
-RNA samples:
-SAMN05791321 --> SRR4342137 (_1 forward / _2 reverse: untrimmed) 
-SAMN05791323 --> SRR4342139 (1 forward / 2 reverse: untrimmed)
+**RNA samples:**
+* SAMN05791321 --> SRR4342137 (_1 forward / _2 reverse: untrimmed) 
+* SAMN05791323 --> SRR4342139 (1 forward / 2 reverse: untrimmed)
 
 ### Schedule 
 
