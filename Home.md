@@ -3,6 +3,22 @@
 This project is based on the paper "Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico 'Dead Zone'" by Thrash et al., 2017. The aim of this project is to identify differences between taxonomic and metabolic composition of prokaryotic communities from metagenomic and metatranscriptomic analysis of samples from oxic and hypoxic zones in the Northern Gulf of Mexico, due to annual algal blooms and water column stratification.
 
 ## Type of Sample
+Samples used for sequencing were collected in the Northern Gulf of Mexico, USA. Whole Metadata information can be found in Table_1. Here is summoned important information from metadata table, from which subset was chosen.
+
+| Run        | BioSample    | Bases      | DATASTORE filetype | lib_const_meth | LibrarySource      | source_mat_id |
+|------------|--------------|------------|--------------------|----------------|--------------------|---------------|
+| SRR4342129 | SAMN05791315 | 5065548142 | fastq,sra          | paired-end     | METAGENOMIC        | D1:DNA        |
+| SRR4342130 | SAMN05791316 | 5864791442 | fastq,sra          | paired-end     | METAGENOMIC        | D2:DNA        |
+| SRR4342131 | SAMN05791325 | 4,3978E+10 | fastq,sra          | paired-end     | METATRANSCRIPTOMIC | E2A:RNA       |
+| SRR4342132 | SAMN05791326 | 2511282180 | fastq,sra          | paired-end     | METATRANSCRIPTOMIC | E4:RNA        |
+| SRR4342133 | SAMN05791317 | 6306590086 | fastq,sra          | paired-end     | METAGENOMIC        | D3:DNA        |
+| SRR4342134 | SAMN05791318 | 6501094472 | fastq,sra          | paired-end     | METAGENOMIC        | E2:DNA        |
+| SRR4342135 | SAMN05791319 | 1,2801E+10 | fastq,sra          | paired-end     | METAGENOMIC        | E2A:DNA       |
+| SRR4342136 | SAMN05791320 | 5489779856 | fastq,sra          | paired-end     | METAGENOMIC        | E4:DNA        |
+| SRR4342137 | SAMN05791321 | 263546572  | contigs,fastq,sra  | paired-end     | METATRANSCRIPTOMIC | D1:RNA        |
+| SRR4342138 | SAMN05791322 | 929167680  | fastq,sra          | paired-end     | METATRANSCRIPTOMIC | D2:RNA        |
+| SRR4342139 | SAMN05791323 | 245034080  | contigs,fastq,sra  | paired-end     | METATRANSCRIPTOMIC | D3:RNA        |
+| SRR4342140 | SAMN05791324 | 109638126  | contigs,fastq,sra  | paired-end     | METATRANSCRIPTOMIC | E2:RNA        |
 
 
 ## Type of Data
