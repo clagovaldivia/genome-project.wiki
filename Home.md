@@ -3,7 +3,7 @@
 This project is based on the paper "Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico 'Dead Zone'" by Thrash et al., 2017. The aim of this project is to identify differences between taxonomic and metabolic composition of prokaryotic communities from metagenomic and metatranscriptomic analysis of samples from oxic and hypoxic zones in the Northern Gulf of Mexico, due to annual algal blooms and water column stratification.
 
 ## Type of Sample
-Samples used for sequencing were collected in the Northern Gulf of Mexico, USA. Whole Metadata information can be found in Table_1. Here is summoned important information from metadata table, from which subset was chosen.
+Samples used for sequencing were collected in the Northern Gulf of Mexico, USA. Whole Metadata information can be found in [Table 1](https://github.com/clagovaldivia/genome-project/blob/main/raw_data/Table_1.metadata.txt). Here is summoned important information from metadata table, from which subset was chosen.
 
 | Run        | BioSample    | Bases      | DATASTORE filetype | lib_const_meth | LibrarySource      | source_mat_id |
 |------------|--------------|------------|--------------------|----------------|--------------------|---------------|
