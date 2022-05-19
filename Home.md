@@ -36,6 +36,8 @@ Four represented **hypoxic **profiles **(D2, D3, E2, E4)** and 2 represented **o
 
 ### Schedule 
 
+![image](https://user-images.githubusercontent.com/52571513/169411967-18171968-f2b9-45be-8d85-a06184924f50.png)
+
 **Week 1**
 
 * Trimming RNA - Trimmomatic (15')
