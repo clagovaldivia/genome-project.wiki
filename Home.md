@@ -77,13 +77,13 @@ Complete the report. Megahit
 |4  |2    |DNA assembly evaluation|Quast                  |Illumina |Completed|NS            |
 |5  |2    |Binning                |Metabat                |Illumina |Completed|NS            |
 |6  |2    |Bin evaluation         |CheckM                 |Illumina |Completed|NS            |
-|7  |2    |Mapping RNA to bins    |BWA and Samtools       |Illumina |Incompleted|NS            |
-|8  |2    |Read coverage          |Samtools               |Illumina |Incompleted|NS            |
-|9  |2    |RNA annotation         |Prokka and EggNOGmapper|Illumina |Incompleted|NS            |
-|10 |2    |Phylogenetic placement |PhyloPhlan             |Illumina |Incompleted|NS            |
-|11 |2    |Extra analyses         |something              |Illumina |Incompleted|NS            |
-|12 |2    |Revision results       |-                      |Illumina |Incompleted|NS            |
-|13 |2    |Answer questions       |-                      |Illumina |Incompleted|NS            |
-|14 |2    |Complete report        |-                      |Illumina |Incompleted|NS            |
-|15 |2    |Prepare presentation   |-                      |Illumina |Incompleted|NS            |
+|7  |2    |Mapping RNA to bins    |BWA and Samtools       |Illumina |Completed|NS            |
+|8  |2    |Read coverage          |Samtools               |Illumina |Completed|NS            |
+|9  |2    |RNA annotation         |Prokka and EggNOGmapper|Illumina |Completed|NS            |
+|10 |2    |Phylogenetic placement |PhyloPhlan             |Illumina |Completed|NS            |
+|11 |2    |Extra analyses         |something              |Illumina |Completed|NS            |
+|12 |2    |Revision results       |-                      |Illumina |Completed|NS            |
+|13 |2    |Answer questions       |-                      |Illumina |Completed|NS            |
+|14 |2    |Complete report        |-                      |Illumina |Completed|NS            |
+|15 |2    |Prepare presentation   |-                      |Illumina |Completed|NS            |
 
