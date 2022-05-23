@@ -31,8 +31,8 @@ Four represented **hypoxic **profiles **(D2, D3, E2, E4)** and 2 represented **o
 * SAMN05791317 --> SRR4342133 (_1 forward / _2 reverse : paired, trimmed) --> D3 (hypoxic sample)
 
 **RNA samples:**
-* SAMN05791321 --> SRR4342137 (_1 forward / _2 reverse: untrimmed) 
-* SAMN05791323 --> SRR4342139 (1 forward / 2 reverse: untrimmed)
+* SAMN05791321 / SRR4342137 (_1 forward / _2 reverse: untrimmed) --> D1
+* SAMN05791323 / SRR4342139 (1 forward / 2 reverse: untrimmed) --> D3
 
 ### Schedule 
 
